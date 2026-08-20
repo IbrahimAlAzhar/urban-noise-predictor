@@ -1,0 +1,6 @@
+*
+!*/
+!*.py
+!*.csv
+!README.md
+!.gitignore
